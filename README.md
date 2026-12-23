@@ -72,11 +72,20 @@ public with sharing class DivyaChokshi {
 
 ## Featured project
 
-### [Agentforce Equipment Service Agent](https://github.com/DivyaChokshi08/agentforce-equipment-service)
+### [Agentforce Equipment Service Platform](https://github.com/DivyaChokshi08/agentforce-equipment-service)
 
-A Salesforce portfolio project demonstrating an Agentforce service assistant for equipment status checks and service appointment booking. It uses invocable Apex actions, a service layer, selectors and automated tests to keep business logic structured and testable.
+An end-to-end Salesforce engineering portfolio project showing how I structure an Agentforce-enabled equipment service experience around reusable Apex business logic.
 
-**Apex · Agentforce · Salesforce CLI · Apex tests**
+- **Agentforce + Apex:** invocable actions for machine status, service-slot discovery and booking, with grounded response patterns.
+- **LWC:** responsive equipment operations dashboard with search, service-status filtering and refresh/error states.
+- **Integration architecture:** Queueable callouts through Named Credentials, correlation IDs, centralized logs and bounded retries.
+- **Metadata-driven design:** configurable Vehicle 360 insight rules using Custom Metadata Types.
+- **Engineering quality:** Apex test classes, HTTP callout mocks, source-validation CI and a protected manual Salesforce org-validation workflow.
+
+**Explore:** [Project README](https://github.com/DivyaChokshi08/agentforce-equipment-service) · [5-minute technical walkthrough](https://github.com/DivyaChokshi08/agentforce-equipment-service/blob/main/docs/portfolio-walkthrough.md) · [Salesforce CI setup](https://github.com/DivyaChokshi08/agentforce-equipment-service/blob/main/docs/salesforce-ci-setup.md)
+
+*Portfolio note: the Vehicle 360 evaluator is metadata-driven, but a live Automotive Cloud / Data Cloud connection is not claimed. Salesforce org validation must be run in a configured non-production org before describing the project as org-tested.*
+
 
 <div align="center">
 <img src="divider.svg" width="100%" alt="">
